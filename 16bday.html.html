@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Happy Birthday Shrimann!</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(to top right, #ffecd2, #fcb69f);
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      overflow: hidden;
+      font-family: 'Comic Sans MS', cursive, sans-serif;
+      position: relative;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      color: white;
+      text-shadow: 2px 2px 6px #000;
+      opacity: 0;
+      animation: fadeInPop 2s ease-out 1s forwards;
+      z-index: 2;
+    }
+
+    .subtitle {
+      font-size: 1.5rem;
+      font-family: Arial, sans-serif;
+      color: white;
+      text-shadow: 1px 1px 4px #000;
+      opacity: 0;
+      animation: fadeInPop 2s ease-out 2.5s forwards;
+      margin-top: 0.5rem;
+    }
+
+    .message-box {
+      max-width: 90%;
+      background-color: rgba(255, 255, 255, 0.9);
+      color: #333;
+      padding: 1rem 1.5rem;
+      border-radius: 10px;
+      margin-top: 1rem;
+      font-size: 1.1rem;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      animation: fadeInPop 2s ease-out 3.5s forwards;
+      opacity: 0;
+      text-align: center;
+    }
+
+    @keyframes fadeInPop {
+      0% {
+        transform: scale(0.5);
+        opacity: 0;
+      }
+      100% {
+        transform: scale(1);
+        opacity: 1;
+      }
+    }
+
+    .cake {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      animation: bounce 1s infinite ease-in-out;
+    }
+
+    .tier {
+      background-color: #fff;
+      border: 5px solid #ddd;
+      border-radius: 10px;
+      box-shadow: inset 0 0 10px #ffffffaa;
+      position: relative;
+    }
+
+    .tier1 {
+      width: 200px;
+      height: 50px;
+      z-index: 1;
+    }
+
+    .tier2 {
+      width: 150px;
+      height: 50px;
+      margin-top: -10px;
+      z-index: 2;
+    }
+
+    .tier3 {
+      width: 100px;
+      height: 50px;
+      margin-top: -10px;
+      z-index: 3;
+    }
+
+    .candle {
+      width: 10px;
+      height: 40px;
+      background: gold;
+      margin-top: -40px;
+      border-radius: 3px;
+      position: relative;
+      z-index: 4;
+    }
+
+    .flame {
+      width: 14px;
+      height: 14px;
+      background: orange;
+      border-radius: 50%;
+      position: absolute;
+      top: -12px;
+      left: -2px;
+      animation: flicker 0.3s infinite alternate;
+    }
+
+    @keyframes flicker {
+      0% { transform: scale(1); opacity: 1; }
+      100% { transform: scale(1.2); opacity: 0.8; }
+    }
+
+    @keyframes bounce {
+      0%   { transform: translateY(0) rotate(0deg); }
+      25%  { transform: translateY(-20px) rotate(-2deg); }
+      50%  { transform: translateY(0) rotate(2deg); }
+      75%  { transform: translateY(-10px) rotate(-1deg); }
+      100% { transform: translateY(0) rotate(0deg); }
+    }
+
+    /* Sparkles */
+    .sparkle {
+      position: absolute;
+      width: 5px;
+      height: 5px;
+      background: white;
+      border-radius: 50%;
+      box-shadow: 0 0 10px white;
+      animation: sparkle 2s infinite ease-in-out;
+    }
+
+    .sparkle:nth-child(odd) {
+      animation-delay: 1s;
+    }
+
+    @keyframes sparkle {
+      0% { opacity: 0; transform: scale(0.5); }
+      50% { opacity: 1; transform: scale(1.5); }
+      100% { opacity: 0; transform: scale(0.5); }
+    }
+
+    /* Confetti */
+    .confetti {
+      position: absolute;
+      width: 8px;
+      height: 8px;
+      background-color: red;
+      animation: fall 4s linear infinite;
+      opacity: 0.8;
+      z-index: 0;
+    }
+
+    .confetti:nth-child(3n) {
+      background-color: blue;
+    }
+
+    .confetti:nth-child(5n) {
+      background-color: yellow;
+    }
+
+    @keyframes fall {
+      0% {
+        transform: translateY(-100px) rotate(0deg);
+        opacity: 1;
+      }
+      100% {
+        transform: translateY(100vh) rotate(360deg);
+        opacity: 0;
+      }
+    }
+
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 1.8rem;
+        text-align: center;
+        padding: 0 1rem;
+      }
+
+      .subtitle {
+        font-size: 1.2rem;
+      }
+
+      .tier1 {
+        width: 140px;
+        height: 40px;
+      }
+
+      .tier2 {
+        width: 100px;
+        height: 40px;
+      }
+
+      .tier3 {
+        width: 70px;
+        height: 40px;
+      }
+
+      .candle {
+        height: 30px;
+      }
+
+      .message-box {
+        font-size: 1rem;
+        padding: 0.8rem 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Sparkles -->
+  <div class="sparkle" style="top:10%; left:20%; animation-delay: 0s;"></div>
+  <div class="sparkle" style="top:30%; left:75%; animation-delay: 0.5s;"></div>
+  <div class="sparkle" style="top:50%; left:10%; animation-delay: 1s;"></div>
+  <div class="sparkle" style="top:70%; left:60%; animation-delay: 1.5s;"></div>
+  <div class="sparkle" style="top:40%; left:40%; animation-delay: 2s;"></div>
+
+  <!-- Confetti -->
+  <div class="confetti" style="left: 10%; animation-delay: 0s;"></div>
+  <div class="confetti" style="left: 30%; animation-delay: 1s;"></div>
+  <div class="confetti" style="left: 50%; animation-delay: 2s;"></div>
+  <div class="confetti" style="left: 70%; animation-delay: 3s;"></div>
+  <div class="confetti" style="left: 90%; animation-delay: 0.5s;"></div>
+  <div class="confetti" style="left: 15%; animation-delay: 1.5s;"></div>
+  <div class="confetti" style="left: 65%; animation-delay: 2.5s;"></div>
+
+  <!-- Cake -->
+  <div class="cake">
+    <div class="candle">
+      <div class="flame"></div>
+    </div>
+    <div class="tier tier3"></div>
+    <div class="tier tier2"></div>
+    <div class="tier tier1"></div>
+  </div>
+
+  <!-- Texts -->
+  <h1>Happy Birthday Shrimann!</h1>
+  <div class="subtitle">Sweet Sixteen</div>
+
+  <!-- Message -->
+  <div class="message-box">
+    Happy birthday, ilysm. Can't believe you're already sixteen. Have a great year!
+  </div>
+
+</body>
+</html>
